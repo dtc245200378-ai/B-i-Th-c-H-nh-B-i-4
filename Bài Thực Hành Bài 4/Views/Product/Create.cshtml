@@ -1,0 +1,21 @@
+﻿@model BaiThucHanhBai4.Models.Product
+
+<h2>Create Product</h2>
+
+<form method="post">
+
+	<p>
+		Name
+		<input asp-for="Name" />
+	</p>
+
+	<p>
+		Price
+		<input asp-for="Price" />
+	</p>
+
+	<button type="submit">Save</button>
+
+</form>
+
+<a asp-action="Index">Back</a>
